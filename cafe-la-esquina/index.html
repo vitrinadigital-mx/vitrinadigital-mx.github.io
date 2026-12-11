@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café La Esquina · Café de especialidad en tu colonia</title>
+<meta name="claude:search" content="Página web de demostración de una cafetería ficticia de barrio, de una sola hoja: menú con precios, horario, mapa, reseñas de ejemplo y botón de WhatsApp. Plantilla de sitio para negocio local.">
+<meta name="description" content="Café de especialidad, pan dulce y desayunos. Abierto todos los días. Pide por WhatsApp.">
+<style>
+  :root{--cafe:#3b2418;--crema:#f7efe5;--acento:#c8702a;--texto:#2a1d15;--gris:#6f5f55}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:var(--crema);line-height:1.55}
+  a{color:inherit}
+  header{background:var(--cafe);color:var(--crema);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+  header strong{font-size:1.15rem;letter-spacing:.5px}
+  header nav a{margin-left:16px;text-decoration:none;font-size:.95rem;opacity:.9}
+  .hero{padding:72px 20px 64px;text-align:center;background:radial-gradient(circle at 80% 20%,#c8702a 0,transparent 45%),linear-gradient(160deg,#5a3624,#2a170e);color:#fff}
+  .hero h1{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:10px}
+  .hero p{font-size:1.15rem;max-width:560px;margin:0 auto 26px;opacity:.95}
+  .btn{display:inline-block;background:#25d366;color:#fff;padding:14px 26px;border-radius:40px;font-weight:700;text-decoration:none;font-size:1.05rem}
+  .btn.sec{background:transparent;border:2px solid #fff;margin-left:8px}
+  section{max-width:960px;margin:0 auto;padding:56px 20px}
+  h2{font-size:1.8rem;margin-bottom:22px;color:var(--cafe)}
+  .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .card h3{color:var(--acento);margin-bottom:12px}
+  .item{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed #e6d8c9}
+  .item:last-child{border:0}
+  .item span:last-child{font-weight:700}
+  .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:start}
+  .horario div{display:flex;justify-content:space-between;padding:6px 0}
+  iframe{width:100%;height:280px;border:0;border-radius:14px}
+  .resenas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .resena{background:#fff;border-radius:14px;padding:20px;font-style:italic}
+  .resena b{display:block;font-style:normal;margin-top:10px;color:var(--gris);font-size:.9rem}
+  .estrellas{color:#e0a100;font-style:normal}
+  footer{background:var(--cafe);color:var(--crema);text-align:center;padding:28px 20px;font-size:.9rem}
+  .flotante{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25);text-decoration:none;font-size:30px}
+  @media(max-width:560px){header nav{display:none}.btn.sec{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<header>
+  <strong>☕ Café La Esquina</strong>
+  <nav><a href="#menu">Menú</a><a href="#visitanos">Visítanos</a><a href="#resenas">Reseñas</a></nav>
+</header>
+
+<div class="hero">
+  <h1>El café de tu colonia</h1>
+  <p>Café de especialidad, pan dulce recién horneado y desayunos caseros. Para llevar o para quedarte.</p>
+  <a class="btn" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank">Pedir por WhatsApp</a>
+  <a class="btn sec" href="#menu">Ver menú</a>
+</div>
+
+<section id="menu">
+  <h2>Menú</h2>
+  <div class="menu">
+    <div class="card"><h3>Café</h3>
+      <div class="item"><span>Americano</span><span>$35</span></div>
+      <div class="item"><span>Capuchino</span><span>$48</span></div>
+      <div class="item"><span>Latte de vainilla</span><span>$55</span></div>
+      <div class="item"><span>Café de olla</span><span>$38</span></div>
+      <div class="item"><span>Frappé de moka</span><span>$62</span></div>
+    </div>
+    <div class="card"><h3>Panadería</h3>
+      <div class="item"><span>Concha</span><span>$18</span></div>
+      <div class="item"><span>Cuernito con jamón y queso</span><span>$45</span></div>
+      <div class="item"><span>Rol de canela</span><span>$35</span></div>
+      <div class="item"><span>Pay de queso (rebanada)</span><span>$48</span></div>
+    </div>
+    <div class="card"><h3>Desayunos</h3>
+      <div class="item"><span>Chilaquiles verdes o rojos</span><span>$95</span></div>
+      <div class="item"><span>Molletes con pico de gallo</span><span>$75</span></div>
+      <div class="item"><span>Hotcakes con fruta</span><span>$85</span></div>
+      <div class="item"><span>Paquete: desayuno + café</span><span>$110</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="visitanos">
+  <h2>Visítanos</h2>
+  <div class="info">
+    <div class="card horario">
+      <h3>Horario</h3>
+      <div><span>Lunes a viernes</span><span>7:30 a 21:00</span></div>
+      <div><span>Sábado</span><span>8:00 a 21:00</span></div>
+      <div><span>Domingo</span><span>9:00 a 15:00</span></div>
+      <p style="margin-top:14px">📍 Av. Ejemplo 123, Col. Centro<br>📞 55 0000 0000</p>
+    </div>
+    <iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Zocalo%20Ciudad%20de%20Mexico&output=embed"></iframe>
+  </div>
+</section>
+
+<section id="resenas">
+  <h2>Lo que dicen nuestros clientes</h2>
+  <div class="resenas">
+    <div class="resena"><span class="estrellas">★★★★★</span><br>"El mejor capuchino de la zona y los chilaquiles están buenísimos."<b>Reseña de ejemplo</b></div>
+    <div class="resena"><span class="estrellas">★★★★★</span><br>"Lugar tranquilo para trabajar, buen wifi y atención muy amable."<b>Reseña de ejemplo</b></div>
+    <div class="resena"><span class="estrellas">★★★★★</span><br>"Pido por WhatsApp y en 10 minutos ya está listo mi café."<b>Reseña de ejemplo</b></div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Café La Esquina · Negocio ficticio, página de demostración<br>
+  Síguenos en Facebook e Instagram: @cafelaesquina
+</footer>
+
+<a class="flotante" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" aria-label="WhatsApp">💬</a>
+</body>
+</html>
